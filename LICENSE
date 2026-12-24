@@ -1,3 +1,36 @@
+Remnant Fieldworks Inc. | Rights and reuse
+24 December 2026
+
+New RF material
+---------------
+Remnant Fieldworks Inc. (RF) reserves all rights in RF-owned material
+first added after the baseline revision below. This includes new portions
+of modified files. You may read and cite that material. For other uses,
+including copying, modification, distribution or commercial use, obtain
+written permission from RF unless a separate license or applicable law
+already permits the use. A specific release or file notice can grant
+additional rights. GitHub users retain their rights under the GitHub terms.
+
+Existing material
+-----------------
+Baseline revision for derekhone/vaultproof-agent-guard
+https://github.com/derekhone/vaultproof-agent-guard/tree/5a208182700fdfff58375c5543c44ed8fa378202
+
+Existing permissions continue for previously licensed material, including
+when carried forward in later versions. Keep the required notices. Earlier
+releases, third-party works and separate agreements retain their original
+terms. This notice grants no additional patent, trademark, private source
+code or hosted service rights.
+
+The published VaultProof Agent Guard source retains its MIT terms. Those
+terms cover the released software within their original scope. The separate
+hosted service and its private backend are outside this distribution.
+
+For permission, contact RF at https://remnantfieldworks.com
+
+Prior notice for previously covered material only
+------------------------------------------------
+
 MIT License
 
 Copyright (c) 2026 Remnant Fieldworks Inc.

@@ -1,4 +1,7 @@
-> **Repository Role:** Production Software — VaultProof Agent Guard (Open Source, Live) · Part of the [Remnant Fieldworks](https://remnantfieldworks.com) research and product ecosystem
+> **Repository Role:** Production Software — VaultProof Agent Guard (v0.2.0 open-source release) · Part of the [Remnant Fieldworks](https://remnantfieldworks.com) research and product ecosystem
+
+> **Reuse terms · December 24, 2026**
+> New RF-owned material after the [previous revision](https://github.com/derekhone/vaultproof-agent-guard/tree/5a208182700fdfff58375c5543c44ed8fa378202) is reserved for reading and citation unless separately licensed or permitted by law. Earlier licenses remain in force for the material they cover. See [LICENSE](LICENSE).
 
 ### Reference vs. Production
 
@@ -7,7 +10,7 @@ This repository publishes research/reference material or public integration inte
 This repository supplies an experimental client and local policy helper, not the private hosted verifier. Local decisions and fallback IDs are not production-signed ProofRecords. A network-error HOLD can reach the configured human callback; callers must not treat that callback as proof of hosted verification. Any release through a human path needs independently established authority and an audit trail. This notice adds no such enforcement.
 
 
-**Where this fits:** [ExecutionProof](https://executionproof.io) is an independent pre-execution governance layer for consequential AI actions — returning ALLOW / HOLD / DENY before Stripe or any downstream system is ever called. Payment authorization is the first production deployment boundary; the same architecture governs infrastructure commands, data release, access changes, and other irreversible actions. This repository is VaultProof Agent Guard, the free and open-source guard you can install today to enforce verification before an agent executes a consequential action.
+**Where this fits:** [ExecutionProof](https://executionproof.io) is an independent pre-execution governance layer for consequential AI actions — returning ALLOW / HOLD / DENY before Stripe or any downstream system is ever called. Payment authorization is the first production deployment boundary; the same architecture governs infrastructure commands, data release, access changes, and other irreversible actions. VaultProof Agent Guard v0.2.0 is the freely available MIT-licensed guard for this use case.
 
 ---
 
@@ -18,7 +21,7 @@ This repository supplies an experimental client and local policy helper, not the
 > Your agent can think freely. It can't spend freely.
 
 > ⚠️ **ALPHA / EXPERIMENTAL — reference implementation.**
-> This is an open-source **reference implementation** demonstrating how
+> Version 0.2.0 is an open-source **reference implementation** demonstrating how
 > *Verification Before Execution* can guard AI-agent wallet actions before
 > signing. It is **not** audited, **not** certified, and **not** intended for
 > production custody or use with real funds. You are responsible for
@@ -249,7 +252,7 @@ does **not** prove, read [THREAT_MODEL.md](./THREAT_MODEL.md).
 
 ## Free (local) vs. hosted (Pro) — records are different
 
-This open-source package is the **free, local tier**. Be precise about what that
+The v0.2.0 package is the **free, local tier**. Be precise about what that
 means, because the two tiers produce different kinds of records:
 
 | | **Local / free (this repo)** | **Hosted / Pro (not in this repo)** |
@@ -266,10 +269,9 @@ means, because the two tiers produce different kinds of records:
 
 ## License & Trademarks
 
-Code is licensed **MIT** — see [LICENSE](./LICENSE). The MIT license covers the
-source code in this repository only.
+The published v0.2.0 source retains its MIT license. See [LICENSE](LICENSE) for the terms on later changes.
 
-It does **not** grant rights to Remnant Fieldworks Inc. trademarks, the hosted
+The new notice grants no additional rights to Remnant Fieldworks Inc. trademarks, the hosted
 ExecutionProof platform/backend, the RF-100 standard, or any patents. **ExecutionProof™**,
 **VaultProof™**, **ProofRecord™**, and **Verification Before Execution™** are
 marks of Remnant Fieldworks Inc., used here to describe the project's origin and

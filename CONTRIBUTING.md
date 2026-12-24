@@ -1,6 +1,6 @@
 # Contributing to VaultProof Agent Guard
 
-Thank you for your interest in contributing to Remnant Fieldworks open-source work.
+Please check the [reuse terms](LICENSE) for the version you are reviewing. Identify the source and license of any material you propose to contribute. Keep proprietary code and unpublished data out of public issues and pull requests.
 
 ## How to Contribute
 

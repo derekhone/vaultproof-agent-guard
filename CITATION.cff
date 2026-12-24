@@ -11,7 +11,7 @@ abstract: >-
 type: software
 version: "0.2.0"
 date-released: "2026-07-15"
-license: MIT
+license-url: "https://github.com/derekhone/vaultproof-agent-guard/blob/main/LICENSE"
 url: "https://github.com/derekhone/vaultproof-agent-guard"
 repository-code: "https://github.com/derekhone/vaultproof-agent-guard"
 doi: "10.5281/zenodo.21386123"
